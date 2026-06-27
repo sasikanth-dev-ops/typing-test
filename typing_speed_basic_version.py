@@ -19,7 +19,7 @@ def typing_test():
     word_count = len(typed_sentence.split())
     wpm = (word_count / time_taken) * 60
 
-    # Calculate accuracy
+    # Calculate accuracy 
     correct_chars = sum(1 for i, c in enumerate(typed_sentence) if i < len(test_sentence) and c == test_sentence[i])
     accuracy = (correct_chars / len(test_sentence)) * 100
 
